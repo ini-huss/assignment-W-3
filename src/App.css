@@ -1,0 +1,36 @@
+.App {
+  text-align: center;
+}
+
+.team-heading{
+  text-align: center;
+  font-size:2rem;
+  margin-bottom:1.5rem;
+}
+.App-link {
+  color: #61dafb;
+}
+.team{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:2rem;
+  padding:2rem;
+  
+}
+.member-card {
+  border: 1px solid rgb(12, 91, 91);
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  width: 250px;
+  color:white;
+  background-color: #043927;
+}
+
+.member-card img {
+  width: 100px;
+ border-radius: 50%;
+}
+
